@@ -4,10 +4,16 @@
 using namespace std; 
 
 class Vehicle{
+
+protected: 
+   string name;    
 public : 
-    string name;
     string model;
     int noOfTyres;
+
+    string getName(){
+        return this->name;
+    }
 
     Vehicle(string _name , string _model , int _noOfTyres){
         cout << "I am inside Vehicle ctor" << endl;
@@ -49,5 +55,6 @@ int main(){
     A.start_engine();
     A.startAC();
     A.stop_engine();
+    
     return 0;
 }

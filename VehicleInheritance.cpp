@@ -15,6 +15,10 @@ public :
         return this->name;
     }
 
+    string getName(){
+        return this->name;
+    }
+
     Vehicle(string _name , string _model , int _noOfTyres){
         cout << "I am inside Vehicle ctor" << endl;
         this->name = _name;
@@ -55,6 +59,7 @@ int main(){
     A.start_engine();
     A.startAC();
     A.stop_engine();
+    
     
     return 0;
 }

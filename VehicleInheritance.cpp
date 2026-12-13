@@ -5,19 +5,13 @@ using namespace std;
 
 class Vehicle{
 
-private: 
+protected: 
    string name;    
 public : 
     string model;
     int noOfTyres;
 
-    string getName(){
-        return this->name;
-    }
-
-    string getName(){
-        return this->name;
-    }
+   
 
     Vehicle(string _name , string _model , int _noOfTyres){
         cout << "I am inside Vehicle ctor" << endl;
@@ -49,7 +43,7 @@ public:
 
 
         void startAC() {
-            cout << "Started AC of " << getName() << model << endl;
+            cout << "Started AC of " << name << model << endl;
         };
 };
 
@@ -59,6 +53,7 @@ int main(){
     A.start_engine();
     A.startAC();
     A.stop_engine();
+    // A.name //inaccessible in man decleared in private mode in base class
     
     
     return 0;
